@@ -12,5 +12,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 model = RandomForestClassifier(n_estimators=100)
 model.fit(X_train, y_train)
 
+print("Hello How are you doing?")
+
 joblib.dump(model, "model.pkl")
 print("✅ Model trained and saved as model.pkl")
